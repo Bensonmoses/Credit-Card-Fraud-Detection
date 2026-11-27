@@ -54,4 +54,4 @@ XGBoost significantly reduces false positives while maintaining recall.
 
 ---
 
-*Benson Moses Palaparthi — [linkedin.com/in/benson-moses-palaparthi](https://www.linkedin.com/in/benson-moses-palaparthi/)*
+*Benson P — [linkedin.com/in/benson-moses](https://www.linkedin.com/in/benson-moses/)*
